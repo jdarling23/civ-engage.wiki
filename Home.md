@@ -9,6 +9,7 @@ The MVP for the API will have the following features
 * Make a REST call to the Google Civic API using the provided address
 * Process the results and package the results into a model containing the information about the US Senators, US House Representative, State Senator, and State Representative
 * Return the model containing the representatives' information
+
 The MVP for the front-end will have the following features
 * Contain a form to accept an address
 * Submit the address to the API
